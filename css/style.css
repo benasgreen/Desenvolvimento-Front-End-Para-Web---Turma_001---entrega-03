@@ -1,0 +1,163 @@
+:root {
+  /* 🎨 Paleta de cores */
+  --cor-primaria: #0066cc;
+  --cor-secundaria: #00bfa6;
+  --cor-sucesso: #28a745;
+  --cor-erro: #dc3545;
+  --cor-neutra-clara: #f5f5f5;
+  --cor-neutra-escura: #333;
+
+  /* 🧱 Espaçamento e tipografia */
+  --espaco-sm: 8px;
+  --espaco-md: 16px;
+  --espaco-lg: 32px;
+  --fonte-titulo: 2rem;
+  --fonte-subtitulo: 1.5rem;
+  --fonte-texto: 1rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: var(--cor-neutra-clara);
+  color: var(--cor-neutra-escura);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+  background: var(--cor-primaria);
+  color: white;
+  padding: var(--espaco-md);
+}
+
+header h1 {
+  font-size: var(--fonte-titulo);
+  margin-bottom: var(--espaco-sm);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: var(--espaco-md);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Conteúdo */
+main {
+  flex: 1;
+  padding: var(--espaco-lg);
+}
+
+section {
+  background: white;
+  border-radius: 8px;
+  padding: var(--espaco-lg);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: var(--espaco-lg);
+}
+
+/* Títulos */
+h2 {
+  font-size: var(--fonte-subtitulo);
+  color: var(--cor-primaria);
+  margin-bottom: var(--espaco-md);
+}
+
+/* Cards de projetos */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: var(--espaco-md);
+  margin-bottom: var(--espaco-md);
+}
+
+.card h3 {
+  margin-bottom: var(--espaco-sm);
+  color: var(--cor-secundaria);
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+  max-width: 400px;
+}
+
+input, select, button {
+  padding: var(--espaco-sm);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: var(--fonte-texto);
+}
+
+button {
+  background: var(--cor-secundaria);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--cor-primaria);
+}
+
+/* Feedback de formulário */
+#msgFeedback {
+  font-weight: bold;
+  margin-top: var(--espaco-md);
+}
+
+#msgFeedback.sucesso {
+  color: var(--cor-sucesso);
+}
+
+#msgFeedback.erro {
+  color: var(--cor-erro);
+}
+
+/* Rodapé */
+footer {
+  background: var(--cor-primaria);
+  color: white;
+  text-align: center;
+  padding: var(--espaco-md);
+  font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--espaco-sm);
+  }
+
+  main {
+    padding: var(--espaco-md);
+  }
+
+  section {
+    padding: var(--espaco-md);
+  }
+}
